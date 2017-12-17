@@ -9,3 +9,4 @@ http://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
 https://www.concretepage.com/java/jdk-8/java-8-stream-allmatch-anymatch-nonematch-example
 https://www.mkyong.com/java8/java-8-collectors-groupingby-and-mapping-example/
 http://www.java2novice.com/java-8/streams/peek-method-example/ (what is peek() - very fundamental understanding)
+https://www.mkyong.com/java8/java-8-optional-in-depth/ - Optional in java8
