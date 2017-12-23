@@ -1,13 +1,11 @@
 ## How to use a synchronized block?
 
-`
 private int myfield;
 
 synchronized(What should go here?){
   myfields = 0;
 }
 
-`
 ### Do NOT synchronize on null 
 
 private Object myObject = null;
@@ -47,7 +45,7 @@ synchronized(LOCK){
 
 final Lock lock = new ReentrantLock();
 
-synchronize(lock){
+synchronized(lock){
 // Reentrant Lock is not meant for it...
 }
 
@@ -62,4 +60,17 @@ try{
 finally{
 lock.unlock();
 }
- 
+
+## What should i lock on?
+
+### The field that you are protecting :)
+
+Map map = new HashMap();
+
+synchronized(map){
+// Code Stuff
+}
+
+
+
+
