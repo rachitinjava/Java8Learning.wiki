@@ -92,3 +92,23 @@ Instead, you can use
 `public String get(String key){`
 `_map.get(key); //Read without synchronization_`
 `}`
+
+## TO DO Double Checked locking Synchronization and use of volatile, static inner class
+
+### Racy Single Checks
+
+`public final class String {`
+`private int hash;`
+`private final char[] value;`
+
+`public int hashCode(){`
+`int h = hash;`
+`if(h == 0){ // Racy single check`
+`//Calculate h from data`
+`hash = h;`
+`}`
+`return h;`
+`}`
+
+### TODO Volatile Arrays
+
