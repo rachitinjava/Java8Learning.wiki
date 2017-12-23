@@ -81,14 +81,14 @@ Instead, you can use
 
 ## Inconsistant Synchronization 
 
-private final Map map = new HashMap();
+`private final Map map = new HashMap();`
 
-public void put(String key,String value){
-_synchronized(map){_
-_map.put(key,value);_ //Modified under synchronization
-_}_
-}
+`public void put(String key,String value){`
+`_synchronized(map){_`
+`_map.put(key,value);_ //Modified under synchronization`
+`_}_`
+`}`
 
-_public String get(String key){_
-_map.get(key); //Read without synchronization_
-_}_
+`public String get(String key){`
+`_map.get(key); //Read without synchronization_`
+`}`
