@@ -1,75 +1,75 @@
 ## How to use a synchronized block?
 
-private int myfield;
+`private int myfield;`
 
-synchronized(What should go here?){
-  myfields = 0;
-}
+`synchronized(What should go here?){`
+  `myfields = 0;`
+`}`
 
 ### Do NOT synchronize on null 
 
-private Object myObject = null;
+`private Object myObject = null;`
 
-synchronized(myobject){
-// Apna Code
-// However, it will throw Null Pointer Exception
-}
+`synchronized(myobject){`
+`// Apna Code`
+`// However, it will throw Null Pointer Exception`
+`}`
 
 ### Do NOT change instance
 
-private MyObject myObject = new MyObject();
+`private MyObject myObject = new MyObject();`
 
-synchronized(myObject){
-myObject = new OtherObject();
-}
+`synchronized(myObject){`
+`myObject = new OtherObject();`
+`}`
 
 ### Do NOT synchronize on String literals
 
-private static final String LOCK = "lock"; 
+`private static final String LOCK = "lock"; `
 
-synchronized(LOCK){
-// My Code Stuff
-// The problem is with the scope of the LOCK.
-}
+`synchronized(LOCK){`
+`// My Code Stuff`
+`// The problem is with the scope of the LOCK.`
+`}`
 
 ### Do NOT synchronize on Autoboxed instances
 
-private static final Integer LOCK = 0;
+`private static final Integer LOCK = 0;`
 
-synchronized(LOCK){
-//My Code Stuff
-// The problem is with the scope of the LOCK. 
-}
+`synchronized(LOCK){`
+`//My Code Stuff`
+`// The problem is with the scope of the LOCK. `
+`}`
 
 ### Do NOT synchronize on Reentrant Lock
 
-final Lock lock = new ReentrantLock();
+`final Lock lock = new ReentrantLock();`
 
-synchronized(lock){
-// Reentrant Lock is not meant for it...
-}
+`synchronized(lock){`
+`// Reentrant Lock is not meant for it...`
+`}`
 
 Instead, you can use
 
-final Lock lock = new ReentrantLock();
+`final Lock lock = new ReentrantLock();`
 
-lock.lock();
-try{
-// stuff
-}
-finally{
-lock.unlock();
-}
+`lock.lock();`
+`try{`
+`// stuff`
+`}`
+`finally{`
+`lock.unlock();`
+`}`
 
 ## What should i lock on?
 
 ### The field that you are protecting :)
 
-Map map = new HashMap();
+`Map map = new HashMap();`
 
-synchronized(map){
-// Code Stuff
-}
+`synchronized(map){`
+`// Code Stuff`
+`}`
 
 
 
