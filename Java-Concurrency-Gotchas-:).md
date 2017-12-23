@@ -65,12 +65,19 @@ Instead, you can use
 
 ### The field that you are protecting :)
 
-`Map map = new HashMap();`
+`private final Map map = new HashMap();`
 
 `synchronized(map){`
 `// Code Stuff`
 `}`
 
+### or we can create an explicit lock object
+
+`private final Object lock = new Object();`
+
+`synchronized(lock){`
+`// Code Stuff`
+`}`
 
 
 
