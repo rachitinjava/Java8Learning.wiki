@@ -11,5 +11,53 @@ synchronized(What should go here?){
 private Object myObject = null;
 
 synchronized(myobject){
-//Null Pointer Exception
+// Apna Code
+// However, it will throw Null Pointer Exception
 }
+
+### Do NOT change instance
+
+private MyObject myObject = new MyObject();
+
+synchronized(myObject){
+myObject = new OtherObject();
+}
+
+### Do NOT synchronize on String literals
+
+private static final String LOCK = "lock"; 
+
+synchronized(LOCK){
+// My Code Stuff
+// The problem is with the scope of the LOCK.
+}
+
+### Do NOT synchronize on Autoboxed instances
+
+private static final Integer LOCK = 0;
+
+synchronized(LOCK){
+//My Code Stuff
+// The problem is with the scope of the LOCK. 
+}
+
+### Do NOT synchronize on Reentrant Lock
+
+final Lock lock = new ReentrantLock();
+
+synchronize(lock){
+// Reentrant Lock is not meant for it...
+}
+
+Instead, you can use
+
+final Lock lock = new ReentrantLock();
+
+lock.lock();
+try{
+// stuff
+}
+finally{
+lock.unlock();
+}
+ 
