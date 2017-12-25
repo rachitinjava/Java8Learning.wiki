@@ -18,6 +18,8 @@ However, it has an order of n^2 complexity. We are doing two things here — ite
 
 Java 8 has a removeIf method in the collection interface. For the ArrayList, it has an advanced implementation, which ends up being to the order of n.
 
+`numbers.removeIf(integer -> !isPrime(integer));`
+
 Here is the source code of the removeIf method from the Java 8 API:
 
 `@Override`
