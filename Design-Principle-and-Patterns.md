@@ -65,3 +65,5 @@ Also, run time dependencies of concrete classes can be provided later on.
 
 God Damn...this is amazing tutorial all principles covered in 15 minutes...
 
+https://www.youtube.com/watch?v=nyxaChZ1row&list=PL4CE9F710017EA77A
+
