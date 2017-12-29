@@ -4,10 +4,10 @@ Facade pattern hides the complexities of the system and provides an interface to
 This pattern involves a single class which provides simplified methods required by client and delegates calls to methods of existing system classes.
 Facade pattern hides the complexities of the system and provides an interface to the client using which the client can access the system.
 
-public class FlightBooker{ 
- public ArrayList<Flight> getFlightsFor(Date from, Date to) 
-  {      //returns flights available in the particular date range 
- }
+public class HotelBooker{ 
+ public ArrayList<Hotel> getHotelNamesFor(Date from, Date to)   {
+      //returns hotels available in the particular date range  
+}
 }
 
 public class FlightBooker{  
