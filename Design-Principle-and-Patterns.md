@@ -24,7 +24,7 @@ Refer this amazing video : https://www.youtube.com/watch?v=_yb4PpJS5S0
 
 car and electic car ...we can check the instanceof in the gasstation...but this could fix a problem..but instead we can think before creating a subtype.
 
-4) Interface Segregation Principle : An interface should not be a fat one and should not contain methods that are not applicable to the implementing class instead we should go for individual interface.
+* Interface Segregation Principle : An interface should not be a fat one and should not contain methods that are not applicable to the implementing class instead we should go for individual interface.
 
 For Example : Let's consider Stream interface, 
 
@@ -49,7 +49,7 @@ public interface WriteStream {
 ...clear();
 }
 
-Dependency Inversion Principle : 
+* Dependency Inversion Principle : 
 1) High level module should not depend on low level module. Both should depends on abstraction.
 2) Abstraction should not depend on details.
 3) Details should depend on abstraction.
