@@ -63,5 +63,5 @@ These dependencies makes it easier to mock the implementation while doing unit t
 
 Also, run time dependencies of concrete classes can be provided later on.
 
-
+God Damn...this is amazing tutorial all principles covered in 15 minutes...
 
