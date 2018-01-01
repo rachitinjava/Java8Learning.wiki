@@ -57,8 +57,9 @@ Web Services - Service class
 
 		Hibernate Architecture
 		======================
-#Hibernate Configuration file
-#hibernate.cfg.xml   which is a default hibernate configuration file name
+Hibernate Configuration file
+hibernate.cfg.xml   which is a default hibernate configuration file name
+
 <hibernate-configuration>
 	<property name="driverClassName">oracle.jdbc.dirver.OracleDriver</>
 	<property name="url">jdbc:oracle:thin:@localhost:1521:xe</>
@@ -66,6 +67,7 @@ Web Services - Service class
 	<property name="password">manager</property>
 	...
 </hibernate-configuration>
+
 -----------------------------------------------------------
 
 Configuration cfg = new Configuration();
