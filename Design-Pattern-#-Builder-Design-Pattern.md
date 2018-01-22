@@ -21,7 +21,10 @@ Requires creating a separate ConcreteBuilder for each different type of Product.
 Requires the builder classes to be mutable.
 
 ### Advantages : 
-
+Solves multiple telescopic constructor problem.
+static inner class
+internally required constructor
+removes the need for setters
 Allows you to vary a product’s internal representation.
 Encapsulates code for construction and representation.
 Provides control over steps of construction process.
