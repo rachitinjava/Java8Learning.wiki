@@ -50,7 +50,8 @@ public interface WriteStream {
 ...clear();
 }
 
-* Dependency Inversion Principle : 
+* Dependency Inversion Principle : High level objects should not depend on low level implementations.
+
 1) High level module should not depend on low level module. Both should depends on abstraction.
 2) Abstraction should not depend on details.
 3) Details should depend on abstraction.
